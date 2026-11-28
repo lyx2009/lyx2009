@@ -13,8 +13,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&height=30&lines=Hi+there%2C+I'm+lyx2009)](https://git.io/typing-svg)
+
 <span> <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3" /> <img src="https://img.shields.io/badge/-JavaScript-oringe?style=flat-square&logo=javascript" /> <img src="https://img.shields.io/badge/-Python-oringe?style=flat-square&logo=python" /> <img src="https://img.shields.io/badge/-Java-oringe?style=flat-square&logo=Java" /> </span>
 
-![Your GitHub stats](https://github-stats-extended.vercel.app/api?username=lyx2009&show_icons=true&hide=contribs,prs&rank_icon=percentile)
+[![GitHub stats-Dark](https://github-stats-extended.vercel.app/api?username=lyx2009&show_icons=true&hide=contribs,prs&rank_icon=percentile&theme=github_dark&hide_border=true#gh-dark-mode-only)](https://github.com/lyx2009#gh-dark-mode-only)
+[![GitHub stats-Light](https://github-stats-extended.vercel.app/api?username=lyx2009&show_icons=true&hide=contribs,prs&rank_icon=percentile&theme=github_light&hide_border=true#gh-light-mode-only)](https://github.com/lyx2009#gh-light-mode-only)
 
 
