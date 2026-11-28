@@ -12,7 +12,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi there, I'm lyx2009(LYX_114514)
-<span > <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3" /> <img src="https://img.shields.io/badge/-JavaScript-oringe?style=flat-square&logo=javascript" /> <img src="https://img.shields.io/badge/-Python-oringe?style=flat-square&logo=python" /> <img src="https://img.shields.io/badge/-Java-oringe?style=flat-square&logo=Java" /> </span>
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyx2009&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /> </div>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&height=30&lines=Hi+there%2C+I'm+lyx2009)](https://git.io/typing-svg)
+<span> <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3" /> <img src="https://img.shields.io/badge/-JavaScript-oringe?style=flat-square&logo=javascript" /> <img src="https://img.shields.io/badge/-Python-oringe?style=flat-square&logo=python" /> <img src="https://img.shields.io/badge/-Java-oringe?style=flat-square&logo=Java" /> </span>
+
+![Your GitHub stats](https://github-stats-extended.vercel.app/api?username=lyx2009&show_icons=true&hide=contribs,prs&rank_icon=percentile)
+
 
