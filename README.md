@@ -21,3 +21,8 @@ Here are some ideas to get you started:
 
 [![Snake-Dark](https://raw.githubusercontent.com/lyx2009/lyx2009/output/snake-dark.svg#gh-dark-mode-only)](https://github.com/lyx2009#gh-dark-mode-only)
 [![Snake-Light](https://raw.githubusercontent.com/lyx2009/lyx2009/output/snake-light.svg#gh-light-mode-only)](https://github.com/lyx2009#gh-light-mode-only)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/lyx2009/lyx2009/output-3d/profile-night-green.svg#gh-dark-mode-only" alt="3D Contributions Dark" />
+  <img src="https://raw.githubusercontent.com/lyx2009/lyx2009/output-3d/profile-day-green.svg#gh-light-mode-only" alt="3D Contributions Light" />
+</div>
