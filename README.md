@@ -18,5 +18,3 @@ Here are some ideas to get you started:
 
 [![GitHub stats-Dark](https://github-stats-extended.vercel.app/api?username=lyx2009&show_icons=true&hide=contribs,prs&rank_icon=percentile&theme=github_dark&hide_border=true#gh-dark-mode-only)](https://github.com/lyx2009#gh-dark-mode-only)
 [![GitHub stats-Light](https://github-stats-extended.vercel.app/api?username=lyx2009&show_icons=true&hide=contribs,prs&rank_icon=percentile&theme=github_light&hide_border=true#gh-light-mode-only)](https://github.com/lyx2009#gh-light-mode-only)
-
-
