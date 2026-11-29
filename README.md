@@ -24,5 +24,5 @@ Here are some ideas to get you started:
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/lyx2009/lyx2009/output-3d/profile-night-green.svg#gh-dark-mode-only" alt="3D Contributions Dark" />
-  <img src="https://raw.githubusercontent.com/lyx2009/lyx2009/output-3d/profile-day-green.svg#gh-light-mode-only" alt="3D Contributions Light" />
+  <img src="https://raw.githubusercontent.com/lyx2009/lyx2009/output-3d/profile-green.svg#gh-light-mode-only" alt="3D Contributions Light" />
 </div>
